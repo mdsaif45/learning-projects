@@ -1,15 +1,12 @@
 # learning-projects
 
-Small projects built while learning HTML, CSS and JavaScript. Kept as an archive.
-Each folder was a separate repo; its commit history is preserved.
+Small projects built while learning HTML, CSS and JavaScript. Each folder was a separate repo; its commit history is preserved.
 
-| Project | Description |
-|---|---|
-| [LoanCalculator](LoanCalculator/) | Calculates interest, cost, monthly payable and more |
-| [tempConverter](tempConverter/) | Temperature converter |
-| [shopingBasket](shopingBasket/) | Shopping basket |
-| [customerDetails](customerDetails/) | Manage customer details |
-| [myteam](myteam/) | My Team page |
-| [mynavbar](mynavbar/) | Navigation bar |
+| Project | Description | Live |
+|---|---|---|
+| [LoanCalculator](LoanCalculator/) | Calculates interest, cost, monthly payable and more | https://mdsaif45.github.io/learning-projects/LoanCalculator/ |
+| [tempConverter](tempConverter/) | Temperature converter | https://mdsaif45.github.io/learning-projects/tempConverter/ |
+| [shopingBasket](shopingBasket/) | Shopping basket | https://mdsaif45.github.io/learning-projects/shopingBasket/ |
+| [customerDetails](customerDetails/) | Manage customer details | https://mdsaif45.github.io/learning-projects/customerDetails/ |
 
-Open any project's `index.html` in a browser to run it.
+UI layout practice (LoginPages, mynavbar, myteam) lives in [ui-practice](https://github.com/mdsaif45/ui-practice).
