@@ -8,5 +8,6 @@ Small projects built while learning HTML, CSS and JavaScript. Each folder was a 
 | [tempConverter](tempConverter/) | Temperature converter | https://mdsaif45.github.io/learning-projects/tempConverter/ |
 | [shopingBasket](shopingBasket/) | Shopping basket | https://mdsaif45.github.io/learning-projects/shopingBasket/ |
 | [customerDetails](customerDetails/) | Manage customer details | https://mdsaif45.github.io/learning-projects/customerDetails/ |
+| [Web-Learning](Web-Learning/) | HTML/CSS tutorial lessons and small pages | https://mdsaif45.github.io/learning-projects/Web-Learning/ |
 
 UI layout practice (LoginPages, mynavbar, myteam) lives in [ui-practice](https://github.com/mdsaif45/ui-practice).
